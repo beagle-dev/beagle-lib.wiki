@@ -25,7 +25,7 @@ Binary installers:<br>
 <br>
 <ul><li><a href='https://www.dropbox.com/s/11kgt2jlq3lzln3/BEAGLE-2.1.2.pkg'>BEAGLE v2.1.2 for Mac OS X 10.6 and later</a></li></ul>
 
-<ul><li><a href='http://beagle-lib.googlecode.com/files/BEAGLE-2.1.msi'>BEAGLE v2.1 for Windows XP and later</a></li></ul>
+<ul><li><a href='https://www.dropbox.com/s/61z48jvruzkwkku/BEAGLE-2.1.msi'>BEAGLE v2.1 for Windows XP and later</a></li></ul>
 
 Installation instructions:<br>
 <br>
