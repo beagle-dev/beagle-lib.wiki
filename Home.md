@@ -20,7 +20,6 @@ The paper describing the algorithms used for calculating likelihoods of sequence
 http://tree.bio.ed.ac.uk/publications/390/
 
 <br>
-<br>
 Binary installers:
 <br>
 <ul><li><a href='https://www.dropbox.com/s/11kgt2jlq3lzln3/BEAGLE-2.1.2.pkg'>BEAGLE v2.1.2 for Mac OS X 10.6 and later</a></li></ul>
