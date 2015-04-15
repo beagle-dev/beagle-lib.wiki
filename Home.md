@@ -20,22 +20,22 @@ The paper describing the algorithms used for calculating likelihoods of sequence
 http://tree.bio.ed.ac.uk/publications/390/
 
 <br>
-
-Binary installers:<br>
+<br>
+Binary installers:
 <br>
 <ul><li><a href='https://www.dropbox.com/s/11kgt2jlq3lzln3/BEAGLE-2.1.2.pkg'>BEAGLE v2.1.2 for Mac OS X 10.6 and later</a></li></ul>
 
 <ul><li><a href='https://www.dropbox.com/s/61z48jvruzkwkku/BEAGLE-2.1.msi'>BEAGLE v2.1 for Windows XP and later</a></li></ul>
-
-Installation instructions:<br>
 <br>
-<ul><li><a href='http://code.google.com/p/beagle-lib/wiki/MacInstallInstructions'>Instructions for installing BEAGLE on Mac OS X</a></li></ul>
-
-<ul><li><a href='http://code.google.com/p/beagle-lib/wiki/WindowsInstallInstructions'>Instructions for installing BEAGLE on Windows</a></li></ul>
-
-<ul><li><a href='http://code.google.com/p/beagle-lib/wiki/LinuxInstallInstructions'>Instructions for installing BEAGLE on Linux</a></li></ul>
-
-Documentation:<br>
+Installation instructions:
 <br>
-<ul><li><a href='http://beagle-lib.googlecode.com/svn/doc/html/beagle_8h.html'>API documentation</a>
-</li><li>[[Release notes|ReleaseNotes]]
+<ul><li>[[Instructions for installing BEAGLE on Mac OS X|MacInstallInstructions]]</li></ul>
+
+<ul><li>[[Instructions for installing BEAGLE on Windows|WindowsInstallInstructions]]</li></ul>
+
+<ul><li>[[Instructions for installing BEAGLE on Linux|LinuxInstallInstructions]]</li></ul>
+<br>
+Documentation:
+<br>
+<ul><li><a href='http://beagle-lib.googlecode.com/svn/doc/html/beagle_8h.html'>API documentation</a></li></ul>
+<ul><li>[[Release notes|ReleaseNotes]]</li></ul>
