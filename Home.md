@@ -38,4 +38,4 @@ Installation instructions:<br>
 Documentation:<br>
 <br>
 <ul><li><a href='http://beagle-lib.googlecode.com/svn/doc/html/beagle_8h.html'>API documentation</a>
-</li><li><a href='http://code.google.com/p/beagle-lib/wiki/ReleaseNotes'>Release notes</a>
+</li><li>[[Release notes|ReleaseNotes]]
