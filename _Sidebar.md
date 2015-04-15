@@ -1,7 +1,7 @@
-[[Home]]
+[[Home]]  
 
-[[Mac Install Instructions|MacInstallInstructions]]
+[[Release Notes|ReleaseNotes]]  
 
-[[Windows Install Instructions|WindowsInstallInstructions]]
-
-[[Linux Install Instructions|LinuxInstallInstructions]]
+[[Mac OS X Install Instructions|MacInstallInstructions]]  
+[[Windows Install Instructions|WindowsInstallInstructions]]  
+[[Linux Install Instructions|LinuxInstallInstructions]]  
