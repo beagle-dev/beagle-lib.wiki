@@ -35,7 +35,7 @@ The NVIDIA CUDA drivers and toolkit can be downloaded from [http://www.nvidia.co
 #### Step 2. Build from the source repository ####
 
 ```
-svn checkout http://beagle-lib.googlecode.com/svn/trunk/ beagle-lib
+git clone --depth=1 https://github.com/beagle-dev/beagle-lib.git
 cd beagle-lib
 ./autogen.sh
 ./configure --prefix=$HOME
