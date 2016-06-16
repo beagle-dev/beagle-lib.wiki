@@ -1,6 +1,9 @@
 ## Installing BEAGLE on Linux ##
 To install BEAGLE on Linux-based operating systems you will need to build BEAGLE from source.
 
+You can either do this in the manual approach -as described below- or use an automated tool such as EasyBuild,
+especially useful if you are into the business of using alternative compilers and toolchains, including GPUs etc:
+Example build options: https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/beagle-lib
 
 ### Installing from source ###
 #### Step 1. Obtain prerequisites ####
