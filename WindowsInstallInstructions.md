@@ -14,7 +14,7 @@ The easiest way to install BEAGLE is to use the binary installer.
 
 After the installations above are complete, you will be ready to use BEAGLE with compatible applications such as BEAST, MrBayes, PhyML and GARLI.
 
-For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.bio.ed.ac.uk/BEAGLE)
+For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.community/beagle)
 
 
 ---
@@ -30,9 +30,9 @@ The following software prerequisites must be installed prior to building libhmsb
   * Intel OpenCL SDK (if you wish to build the OpenCL plugin)
   * NVIDIA CUDA toolkit (if you wish to build the CUDA plugin)
 
-**Step 1.** Obtain a subversion client (such as [TortoiseSVN](http://tortoisesvn.net)) and checkout the source code from the repository:
+**Step 1.** Obtain a Git client (such as [GitHub Desktop](https://desktop.github.com)) and checkout the source code from the repository:
 ```
-http://beagle-lib.googlecode.com/svn/trunk
+https://github.com/beagle-dev/beagle-lib.git
 ```
 
 **Step 2.** Configure your Java path by navigating to **`project\beagle-vs-2012`** and running **`findJava.bat`**.
