@@ -18,18 +18,21 @@ For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE w
 #### Installing from source ####
 If you have problems with the binary installer or wish to use the very latest SVN revision you may build BEAGLE from source.
 
-**Step 1.** You will need to install Xcode, which includes Apple's developer tools. You can download Xcode from the [Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835).
+**Step 1.** You will need to install Xcode Command Line Tools. You can do this by opening a Terminal window and entering:
+```
+xcode-select --install
+```
 
-**Step 2.** Next, you need to obtain the following software packages: _autoconf_, _automake_, and _libtool_. The easiest way to install these is with the [Homebrew package manager](http://brew.sh). Open 'Terminal.app' and paste the installation command from the [Homebrew website](http://brew.sh) (you will find it at the bottom of the page, under _Install Homebrew_). Next enter the following to install the required packages:
+**Step 2.** Next, you need to obtain the following software packages: _autoconf_, _automake_, and _libtool_. The easiest way to install these is with the [Homebrew package manager](http://brew.sh). Open 'Terminal.app' and paste the installation command from the [Homebrew website](http://brew.sh) (you will find it at the top of the page, under _Install Homebrew_). Next enter the following to install the required packages:
 ```
 brew install libtool autoconf automake
 ```
 
 **Step 3. (optional)** To use BEAGLE with CUDA for NVIDIA graphics cards you will need to download and install the [CUDA Toolkit for Mac OS X](https://developer.nvidia.com/cuda-downloads).
 
-**Step 4.** Next you will need to download the BEAGLE source code. In the Terminal, type:
+**Step 4.** Next you will need to download the BEAGLE source code. In the Terminal, change to your preferred directory and type:
 ```
-svn checkout http://beagle-lib.googlecode.com/svn/trunk/ beagle-lib
+git clone git@github.com:beagle-dev/beagle-lib.git
 ```
 This will download the BEAGLE source into a folder called 'beagle-lib'.
 
@@ -38,10 +41,8 @@ This will download the BEAGLE source into a folder called 'beagle-lib'.
 cd beagle-lib
 ./autogen.sh
 ./configure
-make
-sudo make install
+make install
 ```
-You will have to enter your user password for the last of these commands.
 
 **Step 6.** Finally, to check that the installation worked type:
 ```
