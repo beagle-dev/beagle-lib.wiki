@@ -9,7 +9,7 @@ The easiest way to install BEAGLE is to use the binary installer.
 
 After the installations above are complete you will be ready to use BEAGLE with compatible applications such as BEAST, MrBayes, and GARLI.
 
-For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.bio.ed.ac.uk/BEAGLE)
+For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.community/beagle)
 
 
 ---
@@ -32,7 +32,7 @@ brew install libtool autoconf automake
 
 **Step 4.** Next you will need to download the BEAGLE source code. In the Terminal, change to your preferred directory and type:
 ```
-git clone git@github.com:beagle-dev/beagle-lib.git
+git clone --depth=1 https://github.com/beagle-dev/beagle-lib.git
 ```
 This will download the BEAGLE source into a folder called 'beagle-lib'.
 
