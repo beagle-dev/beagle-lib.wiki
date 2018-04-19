@@ -1,5 +1,11 @@
 ## BEAGLE release notes ##
 
+### version 3.0.0 ###
+ * Improved performance for partitioned data sets;
+ * Improved performance for large trees with short alignments;
+ * Improved performance for default CPU implementation, via use of threading;
+ * Several bug fixes.
+
 ### version 2.1.2 ###
   * Fixed OS X binary release issue with GNU libtool shared library dependency.
 
