@@ -25,12 +25,12 @@ Additionally we recommended installing the following optional prerequisites:
 The prerequisite software should be fairly easy to install.
 On Ubuntu and other Debian Linux distributions all the requisite software can be obtained via apt-get:
 ```
-sudo apt-get install build-essential autoconf automake libtool subversion pkg-config openjdk-6-jdk
+sudo apt-get install build-essential autoconf automake libtool git pkg-config openjdk-9-jdk
 ```
 
 OpenCL implementations are available from:
   * Intel http://software.intel.com/en-us/vcsource/tools/opencl-sdk
-  * AMD http://developer.amd.com/tools-and-sdks/heterogeneous-computing/amd-accelerated-parallel-processing-app-sdk/downloads/
+  * AMD https://github.com/RadeonOpenCompute/ROCm
   * NVIDIA https://developer.nvidia.com/opencl
 
 The NVIDIA CUDA drivers and toolkit can be downloaded from [http://www.nvidia.com/object/cuda\_get.html](http://www.nvidia.com/object/cuda_get.html). They need to be installed for BEAGLE to use CUDA for GPU acceleration.
