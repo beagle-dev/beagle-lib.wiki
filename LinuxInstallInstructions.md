@@ -73,4 +73,4 @@ This will run a suite of test programs using the BEAGLE library.
 
 If you get no errors you are ready to use BEAGLE with compatible applications such as BEAST, MrBayes, and GARLI.
 
-For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.bio.ed.ac.uk/BEAGLE)
+For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.community/beagle)
