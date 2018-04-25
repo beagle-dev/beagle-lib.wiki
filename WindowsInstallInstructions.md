@@ -2,7 +2,7 @@
 The easiest way to install BEAGLE is to use the binary installer.
 
 **Step 1.** Download and run the binary installer:
-  * [BEAGLE v2.1 for Windows XP and later](https://www.dropbox.com/s/61z48jvruzkwkku/BEAGLE-2.1.msi) (v3.0.0 for Windows coming soon)
+* [BEAGLE v3.0.0 for Windows 64-bit](https://github.com/beagle-dev/beagle-lib/releases/download/v3.0.0/BEAGLE.v3.0.0.msi)
 
 **Step 2. (optional)** If you wish to use BEAGLE with a multicore Intel CPU via OpenCL, please download and install the latest Intel OpenCL CPU runtime from intel.com:
   * [Intel OpenCL](http://software.intel.com/en-us/vcsource/tools/opencl-sdk)
@@ -25,7 +25,7 @@ If you have problems with the binary installer or wish to use the latest SVN rev
 
 The following software prerequisites must be installed prior to building libhmsbeagle on Windows:
 
-  * Visual Studio 2012
+  * Visual Studio 2017
   * Java Development Kit 1.6 or later
   * Intel OpenCL SDK (if you wish to build the OpenCL plugin)
   * NVIDIA CUDA toolkit (if you wish to build the CUDA plugin)
@@ -35,12 +35,12 @@ The following software prerequisites must be installed prior to building libhmsb
 https://github.com/beagle-dev/beagle-lib.git
 ```
 
-**Step 2.** Configure your Java path by navigating to **`project\beagle-vs-2012`** and running **`findJava.bat`**.
+**Step 2.** Configure your Java path by navigating to **`project\beagle-vs-2017`** and running **`findJava.bat`**.
 
-**Step 3.** Open the Visual Studio 2012 project located at **`project\beagle-vs-2012\libhmsbeagle.sln`**.
+**Step 3.** Open the Visual Studio 2017 project located at **`project\beagle-vs-2017\libhmsbeagle.sln`**.
 
-**Step 4.** Go to **BUILD** -> **Configuration Manager...** in the top menu bar and set the solution configuration to **Release** and the platform to **x64** or **Win32**, according to the architecture of the application you wish to use with BEAGLE.
+**Step 4.** Go to **BUILD** -> **Configuration Manager...** in the top menu bar and set the solution configuration to **Release** and the platform to **x64**.
 
 **Step 5.** Build the solution (**BUILD** -> **Build Solution**).
 
-**Step 6.** The previous step will create **`hmsbeagle*.dll`** files located at **`project\beagle-vs-2012\x64\Release`** or **`project\beagle-vs-2012\Release`**. Copy these **`hmsbeagle*.dll`** files to the directory which contains the executable of the application you wish to use with BEAGLE.
+**Step 6.** The previous step will create **`hmsbeagle*.dll`** files located at **`project\beagle-vs-2017\x64\Release`**. Copy these **`hmsbeagle*.dll`** files to the directory which contains the executable of the application you wish to use with BEAGLE.
