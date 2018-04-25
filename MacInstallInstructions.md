@@ -1,10 +1,10 @@
-### Installing BEAGLE on Mac OS X ###
+### Installing BEAGLE on macOS ###
 The easiest way to install BEAGLE is to use the binary installer.
 
 **Step 1.** Download and run the binary installer:
-  * [BEAGLE v3.0.0 for OS X 10.6 and later](https://github.com/beagle-dev/beagle-lib/releases/download/v3.0.0-pre20180420/BEAGLE.v3.0.0.pkg)
+* [BEAGLE v3.0.0 for macOS](https://github.com/beagle-dev/beagle-lib/releases/download/v3.0.0/BEAGLE.v3.0.0.pkg)
 
-**Step 2. (optional)** If you have OS X v10.6 or later and wish to use BEAGLE with an NVIDIA GPU via CUDA, please download and install the latest NVIDIA CUDA drivers for Mac OS from nvidia.com:
+**Step 2. (optional)** If you have macOS v10.6 or later and wish to use BEAGLE with an NVIDIA GPU via CUDA, please download and install the latest NVIDIA CUDA drivers for Mac OS from nvidia.com:
   * [NVIDIA CUDA drivers for Mac](http://www.nvidia.com/object/mac-driver-archive.html)
 
 After the installations above are complete you will be ready to use BEAGLE with compatible applications such as BEAST, MrBayes, and GARLI.
@@ -16,7 +16,7 @@ For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE w
 
 
 #### Installing from source ####
-If you have problems with the binary installer or wish to use the very latest SVN revision you may build BEAGLE from source.
+If you have problems with the binary installer or wish to use the very latest revision you may build BEAGLE from source.
 
 **Step 1.** You will need to install Xcode Command Line Tools. You can do this by opening a Terminal window and entering:
 ```
