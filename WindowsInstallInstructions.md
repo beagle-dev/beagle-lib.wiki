@@ -2,7 +2,7 @@
 The easiest way to install BEAGLE is to use the binary installer.
 
 **Step 1.** Download and run the binary installer:
-* [BEAGLE v3.0.0 for Windows 64-bit](https://github.com/beagle-dev/beagle-lib/releases/download/v3.0.0/BEAGLE.v3.0.0.msi)
+* [BEAGLE v3.0.1 for Windows 64-bit](https://github.com/beagle-dev/beagle-lib/releases/download/v3.0.1/BEAGLE.v3.0.1.msi)
 
 **Step 2. (optional)** If you wish to use BEAGLE with a multicore Intel CPU via OpenCL, please download and install the latest Intel OpenCL CPU runtime from intel.com:
   * [Intel OpenCL](http://software.intel.com/en-us/vcsource/tools/opencl-sdk)
