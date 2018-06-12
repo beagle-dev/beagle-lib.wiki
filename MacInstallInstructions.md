@@ -28,7 +28,7 @@ xcode-select --install
 brew install libtool autoconf automake
 ```
 
-**Step 3. (optional)** To use BEAGLE with CUDA for NVIDIA graphics cards you will need to download and install the [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and the [CUDA drivers for macOS](http://www.nvidia.com/object/mac-driver-archive.html).
+**Step 3. (optional)** To use BEAGLE with CUDA for NVIDIA graphics cards you will need to download and install the [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and the [CUDA drivers for macOS](http://www.nvidia.com/object/mac-driver-archive.html). Additional you may need to install alternate graphics drivers for macOS from NVIDIA (also known as NVIDIA web drivers).
 
 **Step 4.** Next you will need to download the BEAGLE source code. In the Terminal, change to your preferred directory and type:
 ```
