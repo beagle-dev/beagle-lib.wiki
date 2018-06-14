@@ -2,7 +2,7 @@
 The easiest way to install BEAGLE is to use the binary installer.
 
 **Step 1.** Download and run the binary installer:
-* [BEAGLE v3.0.1 for macOS](https://github.com/beagle-dev/beagle-lib/releases/download/v3.0.1/BEAGLE.v3.0.1.pkg)
+* [BEAGLE v3.0.2 for macOS](https://github.com/beagle-dev/beagle-lib/releases/download/v3.0.2/BEAGLE.v3.0.2.pkg)
 
 **Step 2. (optional)** If you have macOS v10.6 or later and wish to use BEAGLE with an NVIDIA GPU via CUDA, please download and install the latest NVIDIA CUDA drivers for Mac OS from nvidia.com.  Additionally you may need to install alternate graphics drivers for macOS from NVIDIA (also known as NVIDIA web drivers).
   * [NVIDIA CUDA drivers for macOS](http://www.nvidia.com/object/mac-driver-archive.html)
