@@ -1,5 +1,10 @@
 ## BEAGLE release notes ##
 
+### version 3.1.1 ###
+* Fixed `pthread` linking issue on Linux which prevented some programs from loading CPU plugin;
+* Fixed issue with multi-partition mode and unrooted trees on CPU implementation (multi-partition on CPU typically only used for debugging)
+
+
 ### version 3.1.0 ###
 * Automatic resource selection via `beagleGetBenchmarkedResourceList`;
 * Control of CPU threading with `beagleSetCPUThreadCount`;
