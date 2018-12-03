@@ -1,5 +1,8 @@
 ## BEAGLE release notes ##
 
+### version 3.1.2 ###
+* Further fixes to pthread linking problems for Linux compilation under GCC.
+
 ### version 3.1.1 ###
 * Fixed `pthread` linking issue on Linux which prevented some programs from loading CPU plugin;
 * Fixed issue with multi-partition mode and unrooted trees on CPU implementation (multi-partition on CPU typically only used for debugging)
