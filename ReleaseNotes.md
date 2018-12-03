@@ -1,7 +1,10 @@
 ## BEAGLE release notes ##
 
 ### version 3.1.2 ###
-* Further fixes to `pthread` linking problems for Linux compilation under GCC.
+* Further fixes to `pthread` linking problems for Linux compilation under GCC;
+* Fixed issue with odd state counts and CPU SSE;
+* Fixed issue with non nucleotide state counts on AMD GPUs;
+* Adjustments to CPU auto-threading heuristics.
 
 ### version 3.1.1 ###
 * Fixed `pthread` linking issue on Linux which prevented some programs from loading CPU plugin;
