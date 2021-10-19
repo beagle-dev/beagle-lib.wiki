@@ -25,7 +25,7 @@ Additionally we recommended installing the following optional prerequisites:
 The prerequisite software should be fairly easy to install.
 On Ubuntu and other Debian Linux distributions all the requisite software can be obtained via apt-get:
 ```
-sudo apt-get install cmake build-essential autoconf automake libtool git pkg-config openjdk-9-jdk
+sudo apt-get install cmake build-essential autoconf automake libtool git pkg-config openjdk-11-jdk
 ```
 
 OpenCL implementations are available from:
