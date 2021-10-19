@@ -23,9 +23,9 @@ If you have problems with the binary installer or wish to use the very latest re
 xcode-select --install
 ```
 
-**Step 2.** Next, you need to obtain the following software packages: _autoconf_, _automake_, and _libtool_. The easiest way to install these is with the [Homebrew package manager](http://brew.sh). Open 'Terminal.app' and paste the installation command from the [Homebrew website](http://brew.sh) (you will find it at the top of the page, under _Install Homebrew_). Next enter the following to install the required packages:
+**Step 2.** Next, you need to obtain the following software packages: _cmake_. The easiest way to install these is with the [Homebrew package manager](http://brew.sh). Open 'Terminal.app' and paste the installation command from the [Homebrew website](http://brew.sh) (you will find it at the top of the page, under _Install Homebrew_). Next enter the following to install the required packages:
 ```
-brew install libtool autoconf automake
+brew install cmake
 ```
 
 **Step 3. (optional)** To use BEAGLE with CUDA for NVIDIA graphics cards you will need to download and install the [CUDA Toolkit](https://developer.nvidia.com/cuda-downloads) and the [CUDA drivers for macOS](http://www.nvidia.com/object/mac-driver-archive.html). Additionally you may need to install alternate graphics drivers for macOS from NVIDIA (also known as NVIDIA web drivers).
@@ -39,13 +39,16 @@ This will download the BEAGLE source into a folder called 'beagle-lib'.
 **Step 5.** The next step is to compile the BEAGLE library. Type:
 ```
 cd beagle-lib
-./autogen.sh
-./configure
+mkdir build
+cd build
+cmake ..
 make install
 ```
-
+This will compile and install beagle libraries into `/usr/local/lib`.  You can find them by `ls -lt /usr/local/lib/*beagle*`.
+<!--
 **Step 6.** Finally, to check that the installation worked type:
 ```
 make check
 ```
 This will run a suite of test programs using the BEAGLE library.
+-->
