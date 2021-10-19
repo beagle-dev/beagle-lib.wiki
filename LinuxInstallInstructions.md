@@ -10,7 +10,7 @@ Example build options: https://github.com/hpcugent/easybuild-easyconfigs/tree/ma
 
 You will need the following software to download and build BEAGLE from source:
   * gcc (or other equivalent compiler)
-  * make
+  * cmake
   * autoconf
   * automake
   * libtool
@@ -25,7 +25,7 @@ Additionally we recommended installing the following optional prerequisites:
 The prerequisite software should be fairly easy to install.
 On Ubuntu and other Debian Linux distributions all the requisite software can be obtained via apt-get:
 ```
-sudo apt-get install build-essential autoconf automake libtool git pkg-config openjdk-9-jdk
+sudo apt-get install cmake build-essential autoconf automake libtool git pkg-config openjdk-9-jdk
 ```
 
 OpenCL implementations are available from:
@@ -40,10 +40,12 @@ The NVIDIA CUDA drivers and toolkit can be downloaded from [http://www.nvidia.co
 ```
 git clone --depth=1 https://github.com/beagle-dev/beagle-lib.git
 cd beagle-lib
-./autogen.sh
-./configure --prefix=$HOME
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX:PATH=$HOME ..
 make install
 ```
+This will compile and install the library into `$HOME/lib`, you can find them by `ls -lt $HOME/lib/*beagle*`.
 
 #### Step 3. Set environment variables ####
 
@@ -63,6 +65,9 @@ export PKG_CONFIG_PATH=$HOME/lib/pkgconfig:$PKG_CONFIG_PATH
 ```
 This too can be put in a login script.
 
+You are now ready to use BEAGLE with compatible applications such as BEAST, MrBayes, and GARLI.
+
+<!--
 #### Step 4. Verify that everything works ####
 
 Finally, to verify that the installation worked and that your NVIDIA card is working go to the `beagle-lib` directory and type:
@@ -72,5 +77,5 @@ make check
 This will run a suite of test programs using the BEAGLE library.
 
 If you get no errors you are ready to use BEAGLE with compatible applications such as BEAST, MrBayes, and GARLI.
-
+-->
 For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.community/beagle)
