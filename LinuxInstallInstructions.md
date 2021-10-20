@@ -65,17 +65,14 @@ export PKG_CONFIG_PATH=$HOME/lib/pkgconfig:$PKG_CONFIG_PATH
 ```
 This too can be put in a login script.
 
-You are now ready to use BEAGLE with compatible applications such as BEAST, MrBayes, and GARLI.
 
-<!--
 #### Step 4. Verify that everything works ####
 
-Finally, to verify that the installation worked and that your NVIDIA card is working go to the `beagle-lib` directory and type:
+Finally, to verify that the installation worked <!-- and that your NVIDIA card --> is working go to the `beagle-lib` directory and type:
 ```
-make check
+make test
 ```
 This will run a suite of test programs using the BEAGLE library.
 
 If you get no errors you are ready to use BEAGLE with compatible applications such as BEAST, MrBayes, and GARLI.
--->
 For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.community/beagle)
