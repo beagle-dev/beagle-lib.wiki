@@ -45,10 +45,9 @@ cmake ..
 make install
 ```
 This will compile and install beagle libraries into `/usr/local/lib`.  You can find them by `ls -lt /usr/local/lib/*beagle*`.
-<!--
+
 **Step 6.** Finally, to check that the installation worked type:
 ```
-make check
+make test
 ```
 This will run a suite of test programs using the BEAGLE library.
--->
