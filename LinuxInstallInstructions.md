@@ -68,7 +68,7 @@ This too can be put in a login script.
 
 #### Step 4. Verify that everything works ####
 
-Finally, to verify that the installation worked <!-- and that your NVIDIA card --> is working go to the `beagle-lib` directory and type:
+Finally, to verify that the installation worked <!-- and that your NVIDIA card --> is working go to the `beagle-lib/build` directory and type:
 ```
 make test
 ```
