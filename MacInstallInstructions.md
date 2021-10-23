@@ -46,6 +46,24 @@ make install
 ```
 This will compile and install beagle libraries into `/usr/local/lib`.  You can find them by `ls -lt /usr/local/lib/*beagle*`.
 
+The default installation will compile all available BEAGLE variants based on the detected system resources where CPU variant is always built and GPU version has two possible variants (cuda-variant and OpenCL-variant).
+We recommend using cuda-variant if you are using NVIDIA GPU cards by replacing the line
+```
+cmake ..
+```
+with
+```
+cmake -DBUILD_OPENCL=OFF ..
+```
+Similarly, you can choose to turn off cuda build by
+```
+cmake -DBUILD_CUDA=OFF ..
+```
+or turn off both cuda and opencl builds by
+```
+cmake -DBUILD_CUDA=OFF -DBUILD_OPENCL=OFF ..
+```
+
 **Step 6.** Finally, to check that the installation worked type:
 ```
 make test
