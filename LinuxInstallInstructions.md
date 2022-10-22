@@ -64,6 +64,10 @@ or turn off both cuda and opencl builds by
 ```
 cmake -DBUILD_CUDA=OFF -DBUILD_OPENCL=OFF ..
 ```
+Optionally, you can turn off building the JNI component (which generates the java native interface to call beagle from java) by
+```
+cmake -DBUILD_JNI=OFF ..
+```
 
 #### Step 3. Set environment variables ####
 
