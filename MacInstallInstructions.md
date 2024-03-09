@@ -42,7 +42,8 @@ cd beagle-lib
 mkdir build
 cd build
 cmake ..
-make install
+cmake --build .
+cmake --install .
 ```
 This will compile and install beagle libraries into `/usr/local/lib`.  You can find them by `ls -lt /usr/local/lib/*beagle*`.
 
