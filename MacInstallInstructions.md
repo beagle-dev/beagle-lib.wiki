@@ -65,12 +65,13 @@ or turn off both cuda and opencl builds by
 cmake -DBUILD_CUDA=OFF -DBUILD_OPENCL=OFF ..
 ```
 
+<!--
 **Step 6.** Finally, to check that the installation worked type:
 ```
 make test
 ```
 This will run a suite of test programs using the BEAGLE library.
-
+-->
 
 #### Frequently Asked Questions
 
