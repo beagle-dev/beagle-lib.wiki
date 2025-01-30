@@ -100,3 +100,14 @@ If you get no errors you are ready to use BEAGLE with compatible applications su
 -->
 
 For instructions on how to use BEAGLE with BEAST please refer to [Using BEAGLE with BEAST](http://beast.community/beagle)
+
+#### Frequently Asked Questions
+
+1. >CUDA error: "Unknown error" (222).
+
+This error can be caused by several issues.  When facing this error, we suggest to make sure that CUDA is correctly installed via NVIDIA's official recommendation <http://www.nvidia.com/object/cuda_get.html>.  Also, please make sure to update the NVIDIA driver (e.g., see [issue 227](https://github.com/beagle-dev/beagle-lib/issues/227)).  When this error is solved, you should be able to see the actual CUDA error.
+
+2. >CUDA error: "Out of memory" (2) from file </home/zcalamari/beagle-lib/libhmsbeagle/GPU/GPUInterfaceCUDA.cpp>, line 596.
+
+This error happens when the GPU card memory is not enough to perform the BEAGLE calculations.  Please either downsize the data set to fit the GPU card memory or employ higher-end GPU card with more memory or use multiple GPU cards.
+
