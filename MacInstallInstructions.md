@@ -64,6 +64,7 @@ or turn off both cuda and opencl builds by
 ```
 cmake -DBUILD_CUDA=OFF -DBUILD_OPENCL=OFF ..
 ```
+You can also turn off the OpenMP build by adding the flag `-DBUILD_OPENMP=off`.
 
 <!--
 **Step 6.** Finally, to check that the installation worked type:
@@ -81,6 +82,6 @@ This error indicates a java-related environment variable issue that `cmake` cann
 
 However, for it to work properly with `cmake`.  You need to redo the whole process freshly by deleting the `build` folder and recreating it.  So basically, `cd ..`, `rm -rf build`, `mkdir build`, and `cd build`.  Then `cmake ..` should find java and all related include paths for you.
 
-2. What Java JDK to use for ARM-based Macs (e.g. M1, M1 Max/Pro chips)?
+2. What Java JDK to use for ARM-based Macs (e.g., M1, M1 Max/Pro chips)?
 
 One may use an ARM 64-bit build of OpenJDK on M1 macs.  For example, the [Azul Zulu builds of OpenJDK](https://www.azul.com/downloads/?version=java-11-lts&architecture=arm-64-bit&package=jdk).
