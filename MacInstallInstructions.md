@@ -79,6 +79,8 @@ This will run a suite of test programs using the BEAGLE library.
 
 This error indicates a java-related environment variable issue that `cmake` cannot find the path to several JNI header files (e.g. jni.h).  Please make sure that you have Java JDK (not the run time environment) installed, you might encounter a similar error if using BEAST as referenced [here](http://beast.community/beagle#frequently-asked-questions).  You may also want to correctly set the environment variable `JAVA_HOME` as stated in the [reference](http://beast.community/beagle#frequently-asked-questions).
 
+However, for it to work properly with `cmake`.  You need to redo the whole process freshly by deleting the `build` folder and recreating it.  So basically, `cd ..`, `rm -rf build`, `mkdir build`, and `cd build`.  Then `cmake ..` should find java and all related include paths for you.
+
 2. What Java JDK to use for ARM-based Macs (e.g. M1, M1 Max/Pro chips)?
 
 One may use an ARM 64-bit build of OpenJDK on M1 macs.  For example, the [Azul Zulu builds of OpenJDK](https://www.azul.com/downloads/?version=java-11-lts&architecture=arm-64-bit&package=jdk).
